@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Laptop notice for this fork:** do not run `make setup` or `scripts/setup-cluster.sh`. They create a virtual machine
+> with 12 GB of memory, which does not fit the 16 GB development laptop. Use Docker Compose for the application
+> (milestone 1) and k3d from milestone 3. See [CLAUDE.md](CLAUDE.md#laptop-limits).
+
 # Quickstart
 
 Get the cluster running. Then work through **one stage at a time** in [docs/LAB-GUIDE.md](docs/LAB-GUIDE.md) do not read the full guide upfront (~6,000 lines).

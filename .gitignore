@@ -49,3 +49,9 @@ docs/fcc copy.md
 # Content-planning notes
 editorial-candidates.md
 technical-source-material.md
+
+# Local test environment
+.venv/
+.coverage
+.coverage.*
+htmlcov/

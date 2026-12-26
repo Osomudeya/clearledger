@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(make setup *)",
+      "Bash(make aws-up *)",
+      "Bash(bash scripts/setup-cluster.sh *)",
+      "Bash(./scripts/setup-cluster.sh *)",
+      "Bash(multipass launch *)",
+      "Read(.env)",
+      "Read(*.key)",
+      "Read(*.tfstate)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(gh pr create *)",
+      "Bash(gh pr merge *)",
+      "Bash(az *)",
+      "Bash(aws *)",
+      "Bash(terraform apply *)",
+      "Bash(terraform destroy *)",
+      "Bash(tofu apply *)",
+      "Bash(tofu destroy *)",
+      "Bash(kubectl delete *)",
+      "Bash(k3d cluster delete *)",
+      "Bash(docker system prune *)",
+      "Bash(docker volume *)",
+      "Bash(docker compose down *)",
+      "Bash(rm -rf *)",
+      "Bash(sudo *)"
+    ]
+  }
+}

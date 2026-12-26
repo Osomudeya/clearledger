@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **This is a fork.** ClearLedger was created by **Osomudeya Zudonu** and is published at
+> [github.com/Osomudeya/clearledger](https://github.com/Osomudeya/clearledger) under the MIT licence (see [LICENSE](LICENSE)).
+> This fork fixes the application and rebuilds the platform around it. See [PROJECT_STATUS.md](PROJECT_STATUS.md)
+> and [docs/handover/audit.md](docs/handover/audit.md) for what has changed and why.
+
+> [!WARNING]
+> **Laptop notice for this fork:** do not run `make setup` or `scripts/setup-cluster.sh`. They create a virtual machine
+> with 12 GB of memory, which does not fit the 16 GB development laptop. Use Docker Compose for the application
+> (milestone 1) and k3d from milestone 3. See [CLAUDE.md](CLAUDE.md#laptop-limits).
+
 > **ClearLedger v1.0**: 10-stage DevSecOps homelab.
 > Fintech app. Production security. Free to run. Migratable to AWS.
 
